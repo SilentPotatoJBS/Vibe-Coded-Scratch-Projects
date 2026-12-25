@@ -70,6 +70,4 @@ There's no way to actually render Scratch's SVG canvas or run the VM in this env
 
 ---
 
-### My request for this project:
-
-*(Describe here what you want the new Scratch project to do — layout, interactions, any extensions needed, etc.)*
+The User will describe what kind of project they want, and you shall generate it as described. (if long description, ask clarifying questions before building if needed, never guess unless the implementation is obvious and deliberate)
